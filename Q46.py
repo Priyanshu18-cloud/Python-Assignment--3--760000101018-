@@ -1,0 +1,5 @@
+tpl = ("red", "green", "blue", "yellow")
+print("First (positive index 0):", tpl[0])
+print("Third (positive index 2):", tpl[2])
+print("Last (negative index -1):", tpl[-1])
+print("Second last (negative index -2):", tpl[-2])
